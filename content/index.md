@@ -2,8 +2,6 @@
 title: "Ryan's Dev & Game Lab"
 ---
 
-# Welcome to Ryan's Dev & Game Lab 💻🎮
-
 Hi, I work on B2B enterprise projects by day and craft indie games by night.
 
 This blog is my public workbench. It's where I write down what works, what breaks, and what I learned the hard way while building systems and games.

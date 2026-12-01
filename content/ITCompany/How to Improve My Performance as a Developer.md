@@ -3,7 +3,7 @@ title: "How to Improve My Day-to-Day Performance as a Developer"
 parent: "[[index|Ryan's Dev & Game Lab]]"
 ---
 
-# Small Habits That Turn Good Coders into Great Teammates
+_Small Habits That Turn Good Coders into Great Teammates_
 
 > [!NOTE] A Personal Reminder & Living Log
 > None of these habits come naturally to me. When deadlines loom, it is easy to get lazy, skip documentation, or rush onto the next ticket just like anyone else. I wrote this note as a personal reminder and a living log of habits I am actively trying to build in my day-to-day work.

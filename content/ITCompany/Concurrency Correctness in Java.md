@@ -51,3 +51,5 @@ Whenever I review code that shares state across threads, I try to run through th
 I still get tempted to jump straight to clever fine-grained or lock-free code. Most of the time, starting with one simple lock, measuring real traffic, and optimizing only the real bottleneck saves a lot of silent bugs.
 
 Previous post: [[Concurrency in Java|Concurrency in Java: What I Finally Understood After Years of Pretending]].
+
+Next up: [[Java Concurrency Beyond One Big Lock|Java Concurrency Beyond One Big Lock: Four Ways to Keep Code Safe and Fast]].
